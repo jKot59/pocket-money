@@ -1,16 +1,9 @@
 {
   "currency": "EUR",
-  "initialBalanceCents": 144,
+  "initialBalanceCents": 45,
   "savingsTargetCents": 0,
   "freezeEnabled": false,
   "earnings": [
-    {
-      "id": "cat",
-      "date": "2026-11-13",
-      "title": "Weekly pocket money",
-      "description": "Regular pocket money",
-      "amountCents": 500
-    },
     {
       "id": "books",
       "date": "2026-11-20",
