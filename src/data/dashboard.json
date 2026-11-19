@@ -1,8 +1,8 @@
 {
   "currency": "EUR",
   "initialBalanceCents": 45,
-  "savingsTargetCents": 0,
-  "freezeEnabled": false,
+  "savingsTargetCents": 1300,
+  "freezeEnabled": true,
   "earnings": [
     {
       "id": "books",
