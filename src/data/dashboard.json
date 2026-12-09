@@ -1,30 +1,9 @@
 {
   "currency": "EUR",
-  "initialBalanceCents": 45,
-  "savingsTargetCents": 1300,
-  "freezeEnabled": true,
+  "initialBalanceCents": 646,
+  "savingsTargetCents": 0,
+  "freezeEnabled": false,
   "earnings": [
-    {
-      "id": "books",
-      "date": "2026-11-20",
-      "title": "Weekly pocket money",
-      "description": "Regular pocket money",
-      "amountCents": 500
-    },
-    {
-      "id": "baking",
-      "date": "2026-11-27",
-      "title": "Weekly pocket money",
-      "description": "Regular pocket money",
-      "amountCents": 500
-    },
-    {
-      "id": "baking",
-      "date": "2026-12-04",
-      "title": "Weekly pocket money",
-      "description": "Regular pocket money",
-      "amountCents": 500
-    },
     {
       "id": "baking",
       "date": "2026-12-11",
